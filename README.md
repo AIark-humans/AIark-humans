@@ -6,6 +6,7 @@ Hi! I use code to solve engineering and physics problems. I'm interested in **au
 
 | Project | What I worked on |
 | --- | --- |
+| [Canopy & Carousel](https://github.com/AIark-humans/Canopy-Carousel) | Distributed sensing for drone swarms. I developed Canopy’s tree-like sensing groups and Carousel’s rotating camera assignments and target-state parcels, then compared them with Olfati–Saber and Belief Diffusion. |
 | [HELIOS](https://github.com/AIark-humans/MaterialTest-PUBLIC) | A flexible multilayer shield for spacecraft electronics. I handled the Geant4 simulation and computational modelling; my partner focused on manufacturability. |
 | [Flexible Polymer Radiation Shielding](https://github.com/AIark-humans/Aerospace-Radiation-Shielding-Sim-And-Analysis-) | A mass-based comparison of TPU, PDMS, and polyimide against HDPE, with NIST PSTAR validation and Python analysis. Accepted for a poster presentation at the 2026 MRS Fall Meeting. |
 
