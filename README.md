@@ -1,16 +1,17 @@
-## Hi there 👋
+# Ishaan Kumar
 
-<!--
-**AIark-humans/AIark-humans** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hi! I use code to solve engineering and physics problems. I'm interested in **autonomous systems, embedded electronics, and computational physics**. I have a habit of turning some of my simplest questions into projects.
 
-Here are some ideas to get you started:
+## Selected Research
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Project | What I worked on |
+| --- | --- |
+| [HELIOS](https://github.com/AIark-humans/MaterialTest-PUBLIC) | A flexible multilayer shield for spacecraft electronics. I handled the Geant4 simulation and computational modelling; my partner focused on manufacturability. |
+| [Flexible Polymer Radiation Shielding](https://github.com/AIark-humans/Aerospace-Radiation-Shielding-Sim-And-Analysis-) | A mass-based comparison of TPU, PDMS, and polyimide against HDPE, with NIST PSTAR validation and Python analysis. Accepted for a poster presentation at the 2026 MRS Fall Meeting. |
+
+## Other Work
+
+- [CME Speed and Forbush Reduction](https://github.com/AIark-humans/CME-Speed-Forbush-Reduction-Analysis): comparing coronal mass ejection speeds with changes in neutron-monitor counts.
+- [Machine Learning Practice](https://github.com/AIark-humans/MachineLearningPractice): practice with machine learning methods and my own implementations.
+
+I mainly work in **Python and C++**, using Geant4, NumPy, pandas, and Matplotlib for simulation and analysis.
