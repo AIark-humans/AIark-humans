@@ -12,5 +12,6 @@ I'm interested in autonomous systems, embedded electronics, and computational ph
 
 ## Other Projects
 
+- [SMU Drone Target Tracking](https://github.com/AIark-humans/SMU-Drone-Target-Tracking) — Camera-based red-target detection, calibrated distance estimation, and an alignment overlay.
 - [CME Speed and Forbush Decreases](https://github.com/AIark-humans/CME-Speed-Forbush-Reduction-Analysis) — Comparing coronal mass ejection speeds with changes in neutron monitor counts.
 - [Machine Learning Practice](https://github.com/AIark-humans/MachineLearningPractice) — Regression, classification, and gradient descent exercises in Python.
