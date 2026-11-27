@@ -1,6 +1,6 @@
 # Ishaan Kumar
 
-Hi! I use code to solve engineering and physics problems. I'm interested in **autonomous systems, embedded electronics, and computational physics**. I have a habit of turning some of my simplest questions into projects.
+Hi! I use code to solve engineering and physics problems. I'm interested in **autonomous systems, embedded electronics, and computational physics**.
 
 ## Selected Research
 
