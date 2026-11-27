@@ -10,8 +10,14 @@ I'm interested in autonomous systems, embedded electronics, and computational ph
 | [HELIOS](https://github.com/AIark-humans/MaterialTest-PUBLIC) | A flexible multilayer radiation shield for spacecraft electronics. I worked on the Geant4 simulations and computational analysis; my partner, Pratyush Senthil, focused on manufacturability. |
 | [Flexible Polymer Radiation Shielding](https://github.com/AIark-humans/Aerospace-Radiation-Shielding-Sim-And-Analysis-) | I used Geant4 to compare the proton shielding performance of flexible polymers with HDPE at equal areal densities. Accepted for a poster presentation at the 2026 MRS Fall Meeting. |
 
+## Hardware & Prototyping
+
+| Project | What I worked on |
+| --- | --- |
+| [3D-Printed Robotic Gripper](https://github.com/AIark-humans/ArmDesign) | CAD/STL models and fabrication documentation for a 3D-printed gripper, including photos of the printed parts and assembled model. |
+| [Vision-Based UAV Target Localization](https://github.com/AIark-humans/SMU-Drone-Target-Tracking) | I assembled a standard UAV airframe with a team during an SMU summer program, then independently developed the OpenCV software for target detection, calibrated distance estimation, and camera-relative offsets. The airframe itself was not an original design. |
+
 ## Other Projects
 
-- [SMU Drone Target Tracking](https://github.com/AIark-humans/SMU-Drone-Target-Tracking) — Camera-based red-target detection, calibrated distance estimation, and an alignment overlay.
 - [CME Speed and Forbush Decreases](https://github.com/AIark-humans/CME-Speed-Forbush-Reduction-Analysis) — Comparing coronal mass ejection speeds with changes in neutron monitor counts.
 - [Machine Learning Practice](https://github.com/AIark-humans/MachineLearningPractice) — Regression, classification, and gradient descent exercises in Python.
