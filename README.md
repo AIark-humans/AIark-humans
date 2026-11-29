@@ -27,8 +27,8 @@ with limited information or in harsh environments.
 </tr>
 <tr>
 <td width="43%" align="center" valign="middle">
-<a href="https://github.com/AIark-humans/MaterialTest-PUBLIC"><img src="https://raw.githubusercontent.com/AIark-humans/MaterialTest-PUBLIC/main/Graphs/plot_Rad_100MeV.png" alt="Simulated dose versus shield thickness for HELIOS, HDPE, and aluminium at 100 MeV" width="320"></a>
-<p><em>Simulated dose versus thickness at 100 MeV.</em></p>
+<a href="https://github.com/AIark-humans/MaterialTest-PUBLIC"><img src="https://raw.githubusercontent.com/AIark-humans/MaterialTest-PUBLIC/main/assets/photos/helios-test-setup.jpg" alt="HELIOS radiation-testing setup with equipment and instruments on the treatment platform" width="320"></a>
+<p><em>HELIOS radiation-testing setup.</em></p>
 </td>
 <td width="57%" valign="middle">
 <h3><a href="https://github.com/AIark-humans/MaterialTest-PUBLIC">HELIOS</a></h3>
