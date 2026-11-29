@@ -23,7 +23,6 @@ with limited information or in harsh environments.
 <h3><a href="https://github.com/AIark-humans/Canopy-Carousel">Canopy &amp; Carousel</a></h3>
 <p>I developed two distributed sensing algorithms to reduce camera usage in drone swarms while locating targets through triangulation.</p>
 <p><em>Poster accepted · 2026 Southwest Robotics Symposium</em></p>
-<p><a href="https://github.com/AIark-humans/Canopy-Carousel">Explore the algorithms</a></p>
 </td>
 </tr>
 <tr>
@@ -34,7 +33,6 @@ with limited information or in harsh environments.
 <td width="57%" valign="middle">
 <h3><a href="https://github.com/AIark-humans/MaterialTest-PUBLIC">HELIOS</a></h3>
 <p>A flexible multilayer radiation shield for spacecraft electronics. I worked on the Geant4 simulations and computational analysis; my partner, Pratyush Senthil, focused on manufacturability.</p>
-<p><a href="https://github.com/AIark-humans/MaterialTest-PUBLIC">View the shielding study</a></p>
 </td>
 </tr>
 <tr>
@@ -46,7 +44,6 @@ with limited information or in harsh environments.
 <h3><a href="https://github.com/AIark-humans/Aerospace-Radiation-Shielding-Sim-And-Analysis-">Flexible Polymer Radiation Shielding</a></h3>
 <p>I used Geant4 to compare the proton shielding performance of flexible polymers with HDPE at equal areal densities.</p>
 <p><em>Poster accepted · 2026 MRS Fall Meeting</em></p>
-<p><a href="https://github.com/AIark-humans/Aerospace-Radiation-Shielding-Sim-And-Analysis-#pcb-simulation">Explore the PCB simulation</a></p>
 </td>
 </tr>
 </table>
@@ -72,7 +69,6 @@ with limited information or in harsh environments.
 <td width="57%" valign="middle">
 <h3><a href="https://github.com/AIark-humans/ArmDesign">3D-Printed Robotic Gripper</a></h3>
 <p>CAD/STL models and fabrication documentation for a 3D-printed gripper, including the assembly model and photos of the printed parts.</p>
-<p><a href="https://github.com/AIark-humans/ArmDesign">View the design</a> &nbsp;·&nbsp; <a href="https://github.com/AIark-humans/ArmDesign/blob/main/images/GrabberPrintedParts.jpeg">See the printed parts</a></p>
 </td>
 </tr>
 </table>
