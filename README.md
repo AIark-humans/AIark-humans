@@ -33,6 +33,9 @@ with limited information or in harsh environments.
 <td width="57%" valign="middle">
 <h3><a href="https://github.com/AIark-humans/MaterialTest-PUBLIC">HELIOS</a></h3>
 <p>A flexible multilayer radiation shield for spacecraft electronics. I worked on the Geant4 simulations and computational analysis; my partner, Pratyush Senthil, focused on manufacturability.</p>
+<p><em>2nd Grand Award · Texas Science &amp; Engineering Fair<br>
+2nd Place, Materials Science · Greater Austin Regional Science &amp; Engineering Fair<br>
+U.S. provisional patent application filed · January 2026</em></p>
 </td>
 </tr>
 <tr>
