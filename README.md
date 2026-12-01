@@ -20,18 +20,18 @@ with limited information or in harsh environments.
 </td>
 <td width="57%" valign="middle">
 <h3><a href="https://github.com/AIark-humans/Canopy-Carousel">Canopy &amp; Carousel</a></h3>
-<p>I developed two distributed sensing algorithms for drone swarms and evaluated them in 153,000 simulation trials across 510 experimental configurations.</p>
+<p>I independently developed and evaluated two camera-scheduling policies for drone swarms. In a simulated 2 km arena, Carousel reduced median camera-on time on successful runs by 30–44% against two baseline controllers; acquisition rates were 72% for Carousel and 75–81% for the baselines.</p>
 <p><em>Poster accepted · 2026 Southwest Robotics Symposium</em></p>
 </td>
 </tr>
 <tr>
 <td width="43%" align="center" valign="middle">
-<a href="https://github.com/AIark-humans/MaterialTest-PUBLIC"><img src="https://raw.githubusercontent.com/AIark-humans/MaterialTest-PUBLIC/main/assets/photos/helios-test-setup.jpg" alt="HELIOS radiation-testing setup with equipment and instruments on the treatment platform" width="320"></a>
-<p><em>HELIOS radiation-testing setup.</em></p>
+<a href="https://github.com/AIark-humans/MaterialTest-PUBLIC"><img src="https://raw.githubusercontent.com/AIark-humans/MaterialTest-PUBLIC/main/assets/photos/helios-test-setup.jpg" alt="Equipment and instruments arranged for HELIOS" width="320"></a>
+<p><em>Equipment setup for HELIOS.</em></p>
 </td>
 <td width="57%" valign="middle">
 <h3><a href="https://github.com/AIark-humans/MaterialTest-PUBLIC">HELIOS</a></h3>
-<p>A flexible multilayer radiation shield for spacecraft electronics. I developed the Geant4 simulation and computational analysis workflow; my partner, Pratyush Senthil, focused on manufacturability.</p>
+<p>A flexible multilayer radiation shield for spacecraft electronics. I developed the Geant4 simulation and computational analysis workflow; my partner, Pratyush Senthil, focused on manufacturability. At 100 MeV, the archived simulations show about 47% lower summed dose than HDPE across the included thicknesses.</p>
 <p><em>2nd Place in Materials Science · Texas Science &amp; Engineering Fair<br>
 2nd Place in Materials Science · Greater Austin Regional Science &amp; Engineering Fair<br>
 U.S. provisional patent application filed · January 2026</em></p>
@@ -39,13 +39,13 @@ U.S. provisional patent application filed · January 2026</em></p>
 </tr>
 <tr>
 <td width="43%" align="center" valign="middle">
-<a href="https://github.com/AIark-humans/Aerospace-Radiation-Shielding-Sim-And-Analysis-"><img src="https://raw.githubusercontent.com/AIark-humans/Aerospace-Radiation-Shielding-Sim-And-Analysis-/main/Analysis/graphs/pcb-proton-event.png" alt="Geant4 replay of a cyan proton track through a shield and into a circuit board memory die" width="320"></a>
-<p><em>A proton track through the shield and PCB.</em></p>
+<a href="https://github.com/AIark-humans/Aerospace-Radiation-Shielding-Sim-And-Analysis-"><img src="https://raw.githubusercontent.com/AIark-humans/Aerospace-Radiation-Shielding-Sim-And-Analysis-/main/pstar_validation_new/data/HDPE_Stopping_Power.png" alt="Geant4 and NIST PSTAR polyethylene stopping-power comparison" width="320"></a>
+<p><em>Proton stopping power benchmark against NIST PSTAR.</em></p>
 </td>
 <td width="57%" valign="middle">
 <h3><a href="https://github.com/AIark-humans/Aerospace-Radiation-Shielding-Sim-And-Analysis-">Flexible Polymer Radiation Shielding</a></h3>
-<p>I developed a Geant4 simulation and analysis workflow to compare flexible polymers with HDPE at equal areal densities, checking proton stopping powers against NIST reference data.</p>
-<p><em>Poster accepted · 2026 MRS Fall Meeting</em></p>
+<p>I independently developed a Geant4 simulation and analysis workflow to compare flexible polymers at equal mass per unit area. TPU reached 96.4% of the polyethylene reference's mass-efficiency factor under the study's 20–75 MeV weighting.</p>
+
 </td>
 </tr>
 </table>
@@ -55,11 +55,11 @@ U.S. provisional patent application filed · January 2026</em></p>
 <tr>
 <td width="43%" align="center" valign="middle">
 <a href="https://github.com/AIark-humans/UAV-For-Target-Localization/blob/main/assets/demos/target-localization-demo.mp4"><img src="https://raw.githubusercontent.com/AIark-humans/UAV-For-Target-Localization/main/assets/screenshots/target-tracking-example.png" alt="Camera demonstration detecting a red target and displaying distance and offsets" width="320"></a>
-<p><em>Recorded target detection and alignment demo.</em></p>
+<p><em>Target detection and alignment interface.</em></p>
 </td>
 <td width="57%" valign="middle">
 <h3><a href="https://github.com/AIark-humans/UAV-For-Target-Localization">Vision-Based UAV Target Localization</a></h3>
-<p>I independently developed OpenCV software for target detection, calibrated distance estimation, and camera-relative offsets. The UAV platform was assembled with a team during an SMU summer program.</p>
+<p>I independently developed OpenCV software for target detection, camera-based distance estimation, and camera-relative offsets. The UAV platform was assembled with a team during an SMU summer program.</p>
 <p><a href="https://github.com/AIark-humans/UAV-For-Target-Localization/blob/main/assets/demos/target-localization-demo.mp4"><strong>Watch the recorded demo</strong></a></p>
 </td>
 </tr>
@@ -69,7 +69,7 @@ U.S. provisional patent application filed · January 2026</em></p>
 <p><em>Assembly CAD with gears, linkage, and jaws.</em></p>
 </td>
 <td width="57%" valign="middle">
-<h3><a href="https://github.com/AIark-humans/ArmDesign">3D-Printed Robotic Gripper</a></h3>
+<h3><a href="https://github.com/AIark-humans/ArmDesign">Robotic Gripper CAD &amp; Printed Parts</a></h3>
 <p>CAD/STL models and fabrication documentation for a 3D-printed gripper, including the assembly model and photos of the printed parts.</p>
 </td>
 </tr>
