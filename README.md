@@ -26,12 +26,12 @@ with limited information or in harsh environments.
 </tr>
 <tr>
 <td width="43%" align="center" valign="middle">
-<a href="https://github.com/AIark-humans/MaterialTest-PUBLIC"><img src="https://raw.githubusercontent.com/AIark-humans/MaterialTest-PUBLIC/main/assets/photos/helios-test-setup.jpg" alt="Equipment and instruments arranged for HELIOS" width="320"></a>
-<p><em>Equipment setup for HELIOS.</em></p>
+<a href="https://github.com/AIark-humans/MaterialTest-PUBLIC"><img src="https://raw.githubusercontent.com/AIark-humans/MaterialTest-PUBLIC/main/assets/photos/helios-test-setup.jpg" alt="HELIOS proton-beam testing at UT MD Anderson Cancer Center" width="320"></a>
+<p><em>Proton-beam testing at UT MD Anderson Cancer Center.</em></p>
 </td>
 <td width="57%" valign="middle">
 <h3><a href="https://github.com/AIark-humans/MaterialTest-PUBLIC">HELIOS</a></h3>
-<p>A flexible multilayer radiation shield for spacecraft electronics. I developed the Geant4 simulation and computational analysis workflow; my partner, Pratyush Senthil, focused on manufacturability. At 100 MeV, the archived simulations show about 47% lower summed dose than HDPE across the included thicknesses.</p>
+<p>A flexible multilayer radiation shield for spacecraft electronics. I developed the Geant4 simulation and computational analysis workflow; my partner, Pratyush Senthil, focused on manufacturability. The shield was experimentally tested with 220 MeV and 70 MeV proton beams at UT MD Anderson Cancer Center. At 100 MeV, the archived simulations show about 47% lower summed dose than HDPE across the included thicknesses.</p>
 <p><em>2nd Place in Materials Science · Texas Science &amp; Engineering Fair<br>
 2nd Place in Materials Science · Greater Austin Regional Science &amp; Engineering Fair<br>
 U.S. provisional patent application filed · January 2026</em></p>
