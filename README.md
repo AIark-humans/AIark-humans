@@ -39,8 +39,8 @@ U.S. provisional patent application filed · January 2026</em></p>
 </tr>
 <tr>
 <td width="43%" align="center" valign="middle">
-<a href="https://github.com/AIark-humans/Aerospace-Radiation-Shielding-Sim-And-Analysis-"><img src="https://raw.githubusercontent.com/AIark-humans/Aerospace-Radiation-Shielding-Sim-And-Analysis-/main/pstar_validation_new/data/HDPE_Stopping_Power.png" alt="Geant4 and NIST PSTAR polyethylene stopping-power comparison" width="320"></a>
-<p><em>Proton stopping power benchmark against NIST PSTAR.</em></p>
+<a href="https://github.com/AIark-humans/Aerospace-Radiation-Shielding-Sim-And-Analysis-"><img src="https://raw.githubusercontent.com/AIark-humans/Aerospace-Radiation-Shielding-Sim-And-Analysis-/main/assets/pcb/pcb-model.png" alt="Simulated PCB used in the radiation-transport extension" width="320"></a>
+<p><em>PCB radiation-transport extension of the flexible shielding study.</em></p>
 </td>
 <td width="57%" valign="middle">
 <h3><a href="https://github.com/AIark-humans/Aerospace-Radiation-Shielding-Sim-And-Analysis-">Flexible Polymer Radiation Shielding</a></h3>
