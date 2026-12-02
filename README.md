@@ -53,7 +53,7 @@ I independently developed a Geant4 simulation and analysis workflow to compare f
 
 I independently developed OpenCV software for target detection, camera-based distance estimation, and camera-relative offsets. The UAV platform was assembled with a team during an SMU summer program.
 
-[Watch the recorded demo](https://github.com/AIark-humans/UAV-For-Target-Localization/blob/main/assets/demos/target-localization-demo.mp4).
+[Recorded tracking demo (MP4)](https://github.com/AIark-humans/UAV-For-Target-Localization/raw/refs/heads/main/assets/demos/target-localization-demo.mp4).
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/AIark-humans/UAV-For-Target-Localization/main/assets/screenshots/target-tracking-example.png" alt="Camera view detecting a red target and displaying its estimated distance and offsets" width="420">
