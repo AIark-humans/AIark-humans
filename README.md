@@ -1,7 +1,7 @@
 <h1 align="center">Ishaan Kumar</h1>
 
 <p align="center"><strong>Autonomous systems · Embedded electronics · Computational physics</strong></p>
-<p align="center">I build and test systems that have to work with incomplete information or in harsh environments. My projects range from a radiation shield tested in a proton beam to camera software and sensing algorithms for robots. This repository does not represent actual development times, its just carries my projects.</p>
+<p align="center">I build and test systems that have to work with incomplete information or in harsh environments. My projects range from a radiation shield tested in a proton beam to camera software and sensing algorithms for robots. This portfolio documents projects developed over time; GitHub upload dates do not necessarily reflect when the work was carried out.</p>
 
 <p align="center">
   <a href="#selected-research">Selected research</a> ·
@@ -41,7 +41,7 @@ I wrote the simulator and developed two ways for drones to share sensing work. I
 
 Flexible TPU reached 96.4% of rigid polyethylene’s shielding efficiency by mass under the study’s 20–75 MeV solar-proton weighting. I checked my proton stopping-power calculations against NIST data.
 
-*Abstract accepted for poster presentation at the 2026 Materials Research Society (MRS) Fall Meeting; presentation subsequently withdrawn.*
+*Poster accepted for the 2026 Materials Research Society (MRS) Fall Meeting.*
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/AIark-humans/Aerospace-Radiation-Shielding-Sim-And-Analysis-/main/Analysis/graphs/all_materials_plateau_start_vs_energy.png" alt="Areal density at the dose plateau by material and proton energy" width="420">
