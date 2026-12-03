@@ -53,7 +53,7 @@ Flexible TPU reached 96.4% of rigid polyethylene’s shielding efficiency by mas
 
 ### [Vision-Based UAV Target Localization](https://github.com/AIark-humans/UAV-For-Target-Localization)
 
-[Watch the tracking demo](https://github.com/AIark-humans/UAV-For-Target-Localization/raw/refs/heads/main/assets/demos/target-localization-demo.mp4).
+[Watch the tracking demo](https://youtu.be/G-FhhhPU7_8).
 
 I wrote the vision software for Scout Drone, a quadcopter my team assembled at SMU. One camera detected a known marker and estimated its distance and offset from the center of the frame. We presented the drone and its vision algorithm to expert judges at the Governor’s Science and Technology Champions’ Academy symposium.
 
