@@ -15,7 +15,7 @@
 
 My teammate and I developed a flexible shield for spacecraft electronics. We ran [preliminary proton-beam tests](https://github.com/AIark-humans/MaterialTest-PUBLIC#preliminary-proton-beam-tests) on an early prototype at UT MD Anderson before refining the design for more consistent fabrication. In the Geant4 simulations I built, HELIOS cut absorbed dose by 40% and high-risk energy-deposition events by 38% versus high-density polyethylene across the 50, 100, and 150 MeV simulations.
 
-- 2nd place in Materials Science at the Texas Science & Engineering Fair
+- 2nd place in Materials Science at the Texas Science & Engineering Fair at Texas A&M University (College Station, TX)
 - 2nd place in Materials Science at the Greater Austin Regional Science & Engineering Fair
 - U.S. provisional patent application filed in January 2026
 
