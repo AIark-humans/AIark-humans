@@ -1,7 +1,7 @@
 <h1 align="center">Ishaan Kumar</h1>
 
 <p align="center"><strong>Autonomous systems · Embedded electronics · Computational physics</strong></p>
-<p align="center">My work explores how autonomous machines can operate reliably with limited information or in harsh environments.</p>
+<p align="center">I build and test systems that have to work with incomplete information or in harsh environments. My projects range from a radiation shield tested in a proton beam to camera software and sensing algorithms for robots.</p>
 
 <p align="center">
   <a href="#selected-research">Selected research</a> ·
@@ -11,21 +11,9 @@
 
 ## Selected research
 
-### [Canopy & Carousel](https://github.com/AIark-humans/Canopy-Carousel)
-
-I independently developed and evaluated two camera-scheduling policies for drone swarms. In a simulated 2 km arena, Carousel reduced median camera-on time on successful runs by 30–44% against two baseline controllers. Acquisition rates were 72% for Carousel and 75–81% for the baselines.
-
-*Poster accepted for the 2026 Southwest Robotics Symposium.*
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/AIark-humans/Canopy-Carousel/main/docs/figures/carousel_architecture_overview.png" alt="Carousel diagram showing two active cameras and a target estimate passed between drone groups" width="420">
-  <br>
-  <em>Coordinating viewpoints and camera handoffs.</em>
-</p>
-
 ### [HELIOS](https://github.com/AIark-humans/MaterialTest-PUBLIC)
 
-A flexible multilayer radiation shield for spacecraft electronics. I developed the Geant4 simulation and computational analysis workflow. My partner, Pratyush Senthil, focused on manufacturability. Across the 50, 100, and 150 MeV simulation datasets, HELIOS reduced summed dose by approximately 40% and high-risk energy-deposition events by 38% relative to HDPE.
+My teammate and I developed a flexible shield for spacecraft electronics and tested it with proton beams at UT MD Anderson. I built the radiation-transport model. HELIOS cut absorbed dose by 40% and high-risk energy-deposition events by 38% versus high-density polyethylene in pooled simulations at 50, 100, and 150 MeV.
 
 - 2nd place in Materials Science at the Texas Science & Engineering Fair
 - 2nd place in Materials Science at the Greater Austin Regional Science & Engineering Fair
@@ -37,9 +25,21 @@ A flexible multilayer radiation shield for spacecraft electronics. I developed t
   <em>Experimental proton-beam testing of HELIOS at UT MD Anderson Cancer Center at 220 MeV and 70 MeV.</em>
 </p>
 
+### [Canopy & Carousel](https://github.com/AIark-humans/Canopy-Carousel)
+
+I wrote the simulator and developed two ways for drones to share sensing work. In a 2 km simulated arena, Carousel used up to 44% less camera time on successful runs than the comparison methods, locating the object in 72% of trials versus their 75–81%.
+
+*Poster accepted for the 2026 Southwest Robotics Symposium.*
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/AIark-humans/Canopy-Carousel/main/docs/figures/carousel_architecture_overview.png" alt="Carousel diagram showing two active cameras and a target estimate passed between drone groups" width="420">
+  <br>
+  <em>Coordinating viewpoints and camera handoffs.</em>
+</p>
+
 ### [Flexible Polymer Radiation Shielding](https://github.com/AIark-humans/Aerospace-Radiation-Shielding-Sim-And-Analysis-)
 
-I independently developed a Geant4 simulation and analysis workflow to compare flexible polymers at equal mass per unit area. TPU reached 96.4% of the polyethylene reference's mass-efficiency factor under the study's 20–75 MeV weighting.
+Flexible TPU reached 96.4% of rigid polyethylene’s shielding efficiency by mass under the study’s 20–75 MeV solar-proton weighting. I checked my proton stopping-power calculations against NIST data.
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/AIark-humans/Aerospace-Radiation-Shielding-Sim-And-Analysis-/main/assets/pcb/pcb-model.png" alt="Simulated PCB used in the radiation-transport extension" width="420">
@@ -51,9 +51,9 @@ I independently developed a Geant4 simulation and analysis workflow to compare f
 
 ### [Vision-Based UAV Target Localization](https://github.com/AIark-humans/UAV-For-Target-Localization)
 
-I independently developed OpenCV software for target detection, camera-based distance estimation, and camera-relative offsets. The UAV platform was assembled with a team during an SMU summer program.
+[Watch the tracking demo](https://github.com/AIark-humans/UAV-For-Target-Localization/raw/refs/heads/main/assets/demos/target-localization-demo.mp4).
 
-[Recorded tracking demo (MP4)](https://github.com/AIark-humans/UAV-For-Target-Localization/raw/refs/heads/main/assets/demos/target-localization-demo.mp4).
+I wrote the vision software for a quadcopter my team assembled at SMU. One camera detected a known marker and estimated its distance and offset from the center of the frame. We presented the drone and its vision algorithm to expert judges at SMU’s Governor’s Science and Technology Champions’ Academy symposium.
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/AIark-humans/UAV-For-Target-Localization/main/assets/screenshots/target-tracking-example.png" alt="Camera view detecting a red target and displaying its estimated distance and offsets" width="420">
