@@ -13,7 +13,7 @@
 
 ### [HELIOS](https://github.com/AIark-humans/MaterialTest-PUBLIC)
 
-My teammate and I developed a flexible shield for spacecraft electronics and tested it with proton beams at UT MD Anderson. I built the radiation-transport model. HELIOS cut absorbed dose by 40% and high-risk energy-deposition events by 38% versus high-density polyethylene in pooled simulations at 50, 100, and 150 MeV.
+My teammate and I developed a flexible shield for spacecraft electronics and tested an early prototype with proton beams at UT MD Anderson, comparing distal 90% range shifts (R90) against HDPE. I built the radiation-transport model. HELIOS cut absorbed dose by 40% and high-risk energy-deposition events by 38% versus high-density polyethylene in pooled simulations at 50, 100, and 150 MeV.
 
 - 2nd place in Materials Science at the Texas Science & Engineering Fair
 - 2nd place in Materials Science at the Greater Austin Regional Science & Engineering Fair
