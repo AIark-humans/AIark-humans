@@ -1,7 +1,7 @@
 <h1 align="center">Ishaan Kumar</h1>
 
 <p align="center"><strong>Autonomous systems · Embedded electronics · Computational physics</strong></p>
-<p align="center">I build and test systems that have to work with incomplete information or in harsh environments. My projects range from a radiation shield tested in a proton beam to camera software and sensing algorithms for robots.</p>
+<p align="center">I build and test systems that have to work with incomplete information or in harsh environments. My projects range from a radiation shield tested in a proton beam to camera software and sensing algorithms for robots. This repository does not represent actual development times, its just carries my projects.</p>
 
 <p align="center">
   <a href="#selected-research">Selected research</a> ·
