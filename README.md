@@ -13,7 +13,7 @@
 
 ### [HELIOS](https://github.com/AIark-humans/MaterialTest-PUBLIC)
 
-My teammate and I developed a flexible shield for spacecraft electronics and tested an early prototype with proton beams at UT MD Anderson, comparing distal 90% range shifts (R90) against HDPE. I built the radiation-transport model. HELIOS cut absorbed dose by 40% and high-risk energy-deposition events by 38% versus high-density polyethylene in pooled simulations at 50, 100, and 150 MeV.
+My teammate and I developed a flexible shield for spacecraft electronics. We ran [preliminary proton-beam tests](https://github.com/AIark-humans/MaterialTest-PUBLIC#preliminary-proton-beam-tests) on an early prototype at UT MD Anderson before refining the design for more consistent fabrication. In the Geant4 simulations I built, HELIOS cut absorbed dose by 40% and high-risk energy-deposition events by 38% versus high-density polyethylene across the 50, 100, and 150 MeV simulations.
 
 - 2nd place in Materials Science at the Texas Science & Engineering Fair
 - 2nd place in Materials Science at the Greater Austin Regional Science & Engineering Fair
@@ -22,7 +22,7 @@ My teammate and I developed a flexible shield for spacecraft electronics and tes
 <p align="center">
   <img src="https://raw.githubusercontent.com/AIark-humans/MaterialTest-PUBLIC/main/assets/photos/helios-test-setup.jpg" alt="HELIOS proton-beam test setup at UT MD Anderson Cancer Center" width="420">
   <br>
-  <em>Experimental proton-beam testing of HELIOS at UT MD Anderson Cancer Center at 220 MeV and 70 MeV.</em>
+  <em>Preliminary tests of the HELIOS prototype with 70 and 220 MeV proton beams.</em>
 </p>
 
 ### [Canopy & Carousel](https://github.com/AIark-humans/Canopy-Carousel)
@@ -42,9 +42,9 @@ I wrote the simulator and developed two ways for drones to share sensing work. I
 Flexible TPU reached 96.4% of rigid polyethylene’s shielding efficiency by mass under the study’s 20–75 MeV solar-proton weighting. I checked my proton stopping-power calculations against NIST data.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/AIark-humans/Aerospace-Radiation-Shielding-Sim-And-Analysis-/main/assets/pcb/pcb-model.png" alt="Simulated PCB used in the radiation-transport extension" width="420">
+  <img src="https://raw.githubusercontent.com/AIark-humans/Aerospace-Radiation-Shielding-Sim-And-Analysis-/main/Analysis/graphs/all_materials_plateau_start_vs_energy.png" alt="Areal density at the dose plateau by material and proton energy" width="420">
   <br>
-  <em>PCB radiation-transport extension of the flexible shielding study.</em>
+  <em>Areal density needed to reach the dose plateau at each simulated proton energy.</em>
 </p>
 
 ## Hardware & prototyping
@@ -53,7 +53,7 @@ Flexible TPU reached 96.4% of rigid polyethylene’s shielding efficiency by mas
 
 [Watch the tracking demo](https://github.com/AIark-humans/UAV-For-Target-Localization/raw/refs/heads/main/assets/demos/target-localization-demo.mp4).
 
-I wrote the vision software for a quadcopter my team assembled at SMU. One camera detected a known marker and estimated its distance and offset from the center of the frame. We presented the drone and its vision algorithm to expert judges at SMU’s Governor’s Science and Technology Champions’ Academy symposium.
+I wrote the vision software for Scout Drone, a quadcopter my team assembled at SMU. One camera detected a known marker and estimated its distance and offset from the center of the frame. We presented the drone and its vision algorithm to expert judges at SMU’s Governor’s Science and Technology Champions’ Academy symposium.
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/AIark-humans/UAV-For-Target-Localization/main/assets/screenshots/target-tracking-example.png" alt="Camera view detecting a red target and displaying its estimated distance and offsets" width="420">
