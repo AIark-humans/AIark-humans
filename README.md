@@ -22,7 +22,7 @@ My teammate and I developed a flexible shield for spacecraft electronics. We ran
 <p align="center">
   <img src="https://raw.githubusercontent.com/AIark-humans/MaterialTest-PUBLIC/main/assets/photos/helios-test-setup.jpg" alt="HELIOS proton-beam test setup at UT MD Anderson Cancer Center" width="420">
   <br>
-  <em>Preliminary tests of the HELIOS prototype with 70 and 220 MeV proton beams.</em>
+  <em>Preliminary tests of the HELIOS prototype with a 200.3 MeV proton beam.</em>
 </p>
 
 ### [Canopy & Carousel](https://github.com/AIark-humans/Canopy-Carousel)
