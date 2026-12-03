@@ -29,7 +29,7 @@ My teammate and I developed a flexible shield for spacecraft electronics. We ran
 
 I wrote the simulator and developed two ways for drones to share sensing work. In a 2 km simulated arena, Carousel used up to 44% less camera time on successful runs than the comparison methods, locating the object in 72% of trials versus their 75–81%.
 
-*Poster accepted for the 2026 Southwest Robotics Symposium.*
+*Poster accepted for the 2026 Southwest Robotics Symposium at Arizona State University (Tempe, AZ).*
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/AIark-humans/Canopy-Carousel/main/docs/figures/carousel_architecture_overview.png" alt="Carousel diagram showing two active cameras and a target estimate passed between drone groups" width="420">
@@ -41,7 +41,7 @@ I wrote the simulator and developed two ways for drones to share sensing work. I
 
 Flexible TPU reached 96.4% of rigid polyethylene’s shielding efficiency by mass under the study’s 20–75 MeV solar-proton weighting. I checked my proton stopping-power calculations against NIST data.
 
-*Poster accepted for the 2026 Materials Research Society (MRS) Fall Meeting.*
+*Poster accepted for the 2026 Materials Research Society (MRS) Fall Meeting in Boston, MA.*
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/AIark-humans/Aerospace-Radiation-Shielding-Sim-And-Analysis-/main/Analysis/graphs/all_materials_plateau_start_vs_energy.png" alt="Areal density at the dose plateau by material and proton energy" width="420">
