@@ -41,6 +41,8 @@ I wrote the simulator and developed two ways for drones to share sensing work. I
 
 Flexible TPU reached 96.4% of rigid polyethylene’s shielding efficiency by mass under the study’s 20–75 MeV solar-proton weighting. I checked my proton stopping-power calculations against NIST data.
 
+*Poster accepted for the 2026 Materials Research Society (MRS) Fall Meeting.*
+
 <p align="center">
   <img src="https://raw.githubusercontent.com/AIark-humans/Aerospace-Radiation-Shielding-Sim-And-Analysis-/main/Analysis/graphs/all_materials_plateau_start_vs_energy.png" alt="Areal density at the dose plateau by material and proton energy" width="420">
   <br>
