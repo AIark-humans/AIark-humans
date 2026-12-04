@@ -53,14 +53,12 @@ Flexible TPU reached 96.4% of rigid polyethylene’s shielding efficiency by mas
 
 ### [Vision-Based UAV Target Localization](https://github.com/AIark-humans/UAV-For-Target-Localization)
 
-[Watch the tracking demo](https://youtu.be/G-FhhhPU7_8).
-
 I wrote the vision software for Scout Drone, a quadcopter my team assembled at SMU. One camera detected a known marker and estimated its distance and offset from the center of the frame. We presented the drone and its vision algorithm to expert judges at the Governor’s Science and Technology Champions’ Academy symposium.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/AIark-humans/UAV-For-Target-Localization/main/assets/screenshots/target-tracking-example.png" alt="Camera view detecting a red target and displaying its estimated distance and offsets" width="420">
+  <a href="https://youtu.be/G-FhhhPU7_8"><img src="https://raw.githubusercontent.com/AIark-humans/UAV-For-Target-Localization/main/assets/screenshots/target-tracking-example.png" alt="Camera view detecting a red target and displaying its estimated distance and offsets" width="420"></a>
   <br>
-  <em>Target detection and alignment interface.</em>
+  <a href="https://youtu.be/G-FhhhPU7_8"><strong>▶ Watch the 22-second tracking demo on YouTube</strong></a>
 </p>
 
 ### [Robotic Gripper CAD and Printed Parts](https://github.com/AIark-humans/ArmDesign)
