@@ -13,6 +13,8 @@
 
 ### [HELIOS](https://github.com/AIark-humans/MaterialTest-PUBLIC)
 
+*Status: Ongoing research*
+
 My teammate and I developed a flexible shield for spacecraft electronics. We ran [preliminary proton-beam tests](https://github.com/AIark-humans/MaterialTest-PUBLIC#preliminary-proton-beam-tests) on an early prototype at UT MD Anderson before refining the design for more consistent fabrication. In the Geant4 simulations I built, HELIOS cut absorbed dose by 40% and high-risk energy-deposition events by 38% versus high-density polyethylene across the 50, 100, and 150 MeV simulations.
 
 - 2nd place in Materials Science at the Texas Science & Engineering Fair at Texas A&M University (College Station, TX)
@@ -27,6 +29,8 @@ My teammate and I developed a flexible shield for spacecraft electronics. We ran
 
 ### [Canopy & Carousel](https://github.com/AIark-humans/Canopy-Carousel)
 
+*Status: Ongoing research*
+
 I wrote the simulator and developed two ways for drones to share sensing work. In a 2 km simulated arena, Carousel used up to 44% less camera time on successful runs than the comparison methods, locating the object in 72% of trials versus their 75–81%.
 
 *Poster accepted for the 2026 Southwest Robotics Symposium at Arizona State University (Tempe, AZ).*
@@ -38,6 +42,8 @@ I wrote the simulator and developed two ways for drones to share sensing work. I
 </p>
 
 ### [Flexible Polymer Radiation Shielding](https://github.com/AIark-humans/Aerospace-Radiation-Shielding-Sim-And-Analysis-)
+
+*Status: Ongoing research*
 
 Flexible TPU reached 96.4% of rigid polyethylene’s shielding efficiency by mass under the study’s 20–75 MeV solar-proton weighting. I checked my proton stopping-power calculations against NIST data.
 
