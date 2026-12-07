@@ -57,6 +57,17 @@ Flexible TPU reached 96.4% of rigid polyethylene’s shielding efficiency by mas
 
 ## Hardware & prototyping
 
+### [Sonic Mapping — Embedded Ultrasonic Occupancy Mapping](https://github.com/AIark-humans/SonicMapping)
+
+I built an Arduino-based ultrasonic scanner that maps obstacles in a 30 × 30 occupancy grid using just 900 bytes of grid storage. A servo sweeps the sensor while the firmware updates occupancy and confidence estimates, streamed to a live Python viewer. I tested the scanner in a physical obstacle arena.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/AIark-humans/SonicMapping/main/hardware/photos/scanner-assembly.jpg" alt="Assembled Arduino ultrasonic scanner" width="205">
+  <img src="https://raw.githubusercontent.com/AIark-humans/SonicMapping/main/results/figures/visibility.webp" alt="Recorded ultrasonic occupancy map" width="205">
+  <br>
+  <em>Scanner hardware and recorded occupancy map.</em>
+</p>
+
 ### [Vision-Based UAV Target Localization](https://github.com/AIark-humans/UAV-For-Target-Localization)
 
 I wrote the vision software for Scout Drone, a quadcopter my team assembled at SMU. One camera detected a known marker and estimated its distance and offset from the center of the frame. We presented the drone and its vision algorithm to expert judges at the Governor’s Science and Technology Champions’ Academy symposium.
