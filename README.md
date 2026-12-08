@@ -14,7 +14,7 @@ I developed two camera-scheduling algorithms for drone swarms and wrote a simula
   <img src="https://raw.githubusercontent.com/AIark-humans/Canopy-Carousel/main/docs/figures/carousel_architecture_overview.png" alt="Carousel architecture" width="640">
 </p>
 
-### [Hydrogel Enhancing Layer Integrated Orbital Shield (HELIOS)(https://github.com/AIark-humans/MaterialTest-PUBLIC)
+### [Hydrogel Enhancing Layer Integrated Orbital Shield (HELIOS)](https://github.com/AIark-humans/MaterialTest-PUBLIC)
 
 *Status: Ongoing research*
 
