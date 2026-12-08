@@ -32,7 +32,7 @@ I compared flexible polymers with high-density polyethylene (HDPE) using Geant4 
 
 ### [Ultrasonic Occupancy Mapping](https://github.com/AIark-humans/SonicMapping)
 
-An Arduino scanner that stores a 30 × 30 occupancy and confidence grid in 900 bytes.
+An Arduino ultrasonic scanner and Python viewer map obstacles on a 30 × 30 grid using 900 bytes of grid storage. A one-trial photo-derived comparison measured 32.5% occupied-cell precision, 65.0% recall, and 27.7% intersection over union under estimated alignment.
 
 ![Ultrasonic scanner](https://raw.githubusercontent.com/AIark-humans/SonicMapping/main/hardware/photos/scanner-assembly.jpg)
 
