@@ -8,7 +8,7 @@ I'm a high school student interested in electrical engineering, robotics and app
 
 *Status: Ongoing research*
 
-I developed two camera-scheduling algorithms for drone swarms and wrote a simulator to test them. Carousel used up to 44% less camera time on successful runs in the largest arena, with a lower acquisition rate. SWRS poster accepted.
+I developed two camera-scheduling algorithms for drone swarms and wrote a simulator to test them. Carousel used up to 44% less camera time on successful runs in the largest arena, with a lower acquisition rate. Southwest Robotics Symposium (SWRS) poster accepted.
 
 ![Carousel architecture](https://raw.githubusercontent.com/AIark-humans/Canopy-Carousel/main/docs/figures/carousel_architecture_overview.png)
 
@@ -16,7 +16,7 @@ I developed two camera-scheduling algorithms for drone swarms and wrote a simula
 
 *Status: Ongoing research*
 
-My teammate and I developed a flexible spacecraft radiation shield and tested an early prototype at UT MD Anderson. Our project received the 2nd Grand Award at TXSEF and 2nd place in Materials Science at GARSEF; we filed a U.S. provisional patent application.
+My teammate and I developed a flexible spacecraft radiation shield and tested an early prototype at University of Texas MD Anderson. Our project received the 2nd Grand Award at the Texas Science and Engineering Fair (TXSEF) and 2nd place in Materials Science at the Greater Austin Regional Science and Engineering Fair (GARSEF); we filed a United States provisional patent application.
 
 ![Proton beam test setup](https://raw.githubusercontent.com/AIark-humans/MaterialTest-PUBLIC/main/assets/photos/helios-test-setup.jpg)
 
@@ -24,7 +24,7 @@ My teammate and I developed a flexible spacecraft radiation shield and tested an
 
 *Status: Ongoing research*
 
-I compared flexible polymers with HDPE using Geant4 and checked stopping power against NIST data. MRS poster accepted (later withdrawn).
+I compared flexible polymers with high-density polyethylene (HDPE) using Geant4 and checked stopping power against National Institute of Standards and Technology (NIST) data. Materials Research Society (MRS) poster accepted (later withdrawn).
 
 ![Material comparison](https://raw.githubusercontent.com/AIark-humans/Aerospace-Radiation-Shielding-Sim-And-Analysis-/main/Analysis/graphs/all_materials_plateau_start_vs_energy.png)
 
@@ -36,14 +36,14 @@ An Arduino scanner that stores a 30 × 30 occupancy and confidence grid in 900 b
 
 ![Ultrasonic scanner](https://raw.githubusercontent.com/AIark-humans/SonicMapping/main/hardware/photos/scanner-assembly.jpg)
 
-### [UAV Target Localization](https://github.com/AIark-humans/UAV-For-Target-Localization)
+### [Unmanned Aerial Vehicle (UAV) Target Localization](https://github.com/AIark-humans/UAV-For-Target-Localization)
 
-I wrote the single-camera target tracking software for a quadcopter my team assembled at SMU. [Video demo](https://youtu.be/G-FhhhPU7_8).
+I wrote the single-camera target tracking software for a quadcopter my team assembled at Southern Methodist University (SMU). [Video demo](https://youtu.be/G-FhhhPU7_8).
 
 ![Our quadcopter](https://raw.githubusercontent.com/AIark-humans/UAV-For-Target-Localization/main/assets/platform/assembled-uav-platform.png)
 
 ### [Robotic Gripper](https://github.com/AIark-humans/ArmDesign)
 
-CAD models and 3D-printed components for a gear-linked gripper.
+Computer-aided design (CAD) models and 3D-printed components for a gear-linked gripper.
 
 ![Printed gripper components](https://raw.githubusercontent.com/AIark-humans/ArmDesign/main/images/GrabberPrintedParts.jpeg)
