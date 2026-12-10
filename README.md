@@ -36,10 +36,6 @@ I used Geant4 to compare the mass of flexible polymers and high-density polyethy
   <a href="https://github.com/AIark-humans/Aerospace-Radiation-Shielding-Sim-And-Analysis-/tree/main/PCBModel#readme">Supplementary PCB model</a>
 </p>
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/AIark-humans/Aerospace-Radiation-Shielding-Sim-And-Analysis-/main/Analysis/graphs/all_materials_plateau_start_vs_energy.png" alt="Material comparison" width="640">
-</p>
-
 ## Hardware
 
 ### [Ultrasonic Occupancy Mapping](https://github.com/AIark-humans/SonicMapping)
