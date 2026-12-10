@@ -41,7 +41,7 @@ I used Geant4 to compare the mass of flexible polymers and high-density polyethy
 I developed an ultrasonic occupancy mapping system that maintains a **30 × 30 grid using 900 bytes of grid storage and less than 1.2 kB of memory for mapping**. Using an Arduino Uno R3 and a servo-mounted ultrasonic sensor, I created a map of the test arena and **detected 26 of 40 cells occupied by targets**. Most missed detections were attributable to occlusion and the sensor’s 15° beam spread.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/AIark-humans/SonicMapping/main/hardware/photos/scanner-assembly.jpg" alt="Ultrasonic scanner" width="640">
+  <img src="https://raw.githubusercontent.com/AIark-humans/SonicMapping/main/results/figures/visibility.webp" alt="Recorded 30 × 30 ultrasonic occupancy grid" width="640">
 </p>
 
 ### [Autonomous Ultrasonic Rover](https://github.com/AIark-humans/Autonomous-Rover)
