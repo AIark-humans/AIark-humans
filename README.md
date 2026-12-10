@@ -18,7 +18,7 @@ I developed two camera-scheduling algorithms for drone swarms and **independentl
 
 *Status: Ongoing research*
 
-My teammate and I developed a flexible spacecraft radiation shield and **tested an early prototype at the University of Texas MD Anderson Cancer Center**. Our project received the **2nd Grand Award at the Texas Science and Engineering Fair** and **2nd place in Materials Science at the Greater Austin Regional Science and Engineering Fair**. We also filed a **U.S. provisional patent application**.
+I developed a Geant4 simulation to test the for flexible spacecraft radiation shield a teammate and I created. I also designed and executed an experiment to **test an early prototype at the University of Texas MD Anderson Cancer Center**. Our project received the **2nd Grand Award at the Texas Science and Engineering Fair** and **2nd place in Materials Science at the Greater Austin Regional Science and Engineering Fair**. I also filed a **U.S. provisional patent application**.
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/AIark-humans/MaterialTest-PUBLIC/main/assets/photos/helios-test-setup.jpg" alt="Proton beam test setup" width="640">
