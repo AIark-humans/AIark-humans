@@ -31,6 +31,12 @@ My teammate and I developed a flexible spacecraft radiation shield and **tested 
 I used Geant4 to compare the mass of flexible polymers and high-density polyethylene (HDPE) needed to reach a dose plateau. I **checked proton stopping power for polyethylene and Kapton against National Institute of Standards and Technology (NIST) data**. **The Materials Research Society accepted my poster for its Fall Meeting.**
 
 <p align="center">
+  <img src="https://raw.githubusercontent.com/AIark-humans/Aerospace-Radiation-Shielding-Sim-And-Analysis-/main/assets/pcb/pcb-model.png" alt="Geant4 render of the populated PCB behind a three-layer shield" width="640">
+  <br>
+  <a href="https://github.com/AIark-humans/Aerospace-Radiation-Shielding-Sim-And-Analysis-/tree/main/PCBModel#readme">Supplementary PCB model</a>
+</p>
+
+<p align="center">
   <img src="https://raw.githubusercontent.com/AIark-humans/Aerospace-Radiation-Shielding-Sim-And-Analysis-/main/Analysis/graphs/all_materials_plateau_start_vs_energy.png" alt="Material comparison" width="640">
 </p>
 
