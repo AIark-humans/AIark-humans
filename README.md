@@ -44,6 +44,14 @@ I built an Arduino ultrasonic scanner that maps obstacles on a 30 × 30 grid in 
   <img src="https://raw.githubusercontent.com/AIark-humans/SonicMapping/main/hardware/photos/scanner-assembly.jpg" alt="Ultrasonic scanner" width="640">
 </p>
 
+### [Autonomous Ultrasonic Rover](https://github.com/AIark-humans/Autonomous-Rover)
+
+I designed and assembled a 3D-printed, three-wheel rover integrating my ultrasonic occupancy mapping system, an Arduino Uno R3, and two independently driven motors. The prototype is assembled, and navigation testing is underway.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/AIark-humans/Autonomous-Rover/main/rover-prototype.jpg" alt="Assembled autonomous ultrasonic rover" width="640">
+</p>
+
 ### [Unmanned Aerial Vehicle (UAV) Target Localization](https://github.com/AIark-humans/UAV-For-Target-Localization)
 
 I wrote the single-camera tracking software for a quadcopter my team assembled at Southern Methodist University (SMU). [Video demo](https://youtu.be/G-FhhhPU7_8).
