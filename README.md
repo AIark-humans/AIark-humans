@@ -32,8 +32,6 @@ I used Geant4 to compare the mass of flexible polymers and high-density polyethy
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/AIark-humans/Aerospace-Radiation-Shielding-Sim-And-Analysis-/main/assets/pcb/pcb-model.png" alt="Geant4 render of the populated PCB behind a three-layer shield" width="640">
-  <br>
-  <a href="https://github.com/AIark-humans/Aerospace-Radiation-Shielding-Sim-And-Analysis-/tree/main/PCBModel#readme">Supplementary PCB model</a>
 </p>
 
 ## Hardware
@@ -44,8 +42,6 @@ I developed an ultrasonic occupancy mapping system that maintains a **30 × 30 g
 
 <p align="center">
   <a href="https://github.com/AIark-humans/SonicMapping#pcb-extension"><img src="https://raw.githubusercontent.com/AIark-humans/SonicMapping/main/hardware/kicad/UltraSonicMappingPCB/pcb-top.png" alt="Revision 1.0 two-layer Arduino Nano carrier PCB layout" width="640"></a>
-  <br>
-  <sub>Rev 1.0 PCB design — fabrication and testing pending.</sub>
 </p>
 
 ### [Autonomous Ultrasonic Rover](https://github.com/AIark-humans/Autonomous-Rover)
